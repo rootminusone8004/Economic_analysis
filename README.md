@@ -1,49 +1,27 @@
-# Economic Analysis
+# 🚨⚠️ **Important Notice: Do NOT Fork This Branch!** ⚠️🚨
 
-![License: MIT](https://img.shields.io/badge/License-MIT-800000.svg)
+Welcome to the **dev** branch. This branch is dedicated to active development and is **not** intended for forking or production use.
 
-## 📘 what it is
+---
 
-This repository holds the results of economic analysis — models, visualizations, and data-driven insights.
+## ❌ Why You Should NOT Fork This Branch
 
-## 🛠️ Installation
+- ⚙️ **Unstable code:** This branch contains in-progress features and experiments that may break frequently.
+- 🔄 **Frequent changes:** The dev branch is constantly updated and rebased, making forks hard to maintain.
+- 🧹 **Clean main preferred:** Please fork the **main** branch for stable, production-ready code.
+- 🚫 **Avoid merge conflicts:** Forking dev can cause complex merge conflicts and confusion down the line.
 
-Follow the steps below to set up the project on your local machine.
+---
 
-### 1. Clone the Repository
+## ✅ Recommended Actions
 
-``` bash
-git clone https://github.com/rootminusone8004/Economic_analysis.git
-cd Economic_analysis
-```
+- 👉 **Fork the `main` branch** instead for any development or production needs.
+- 📚 **Stay updated** by pulling the latest changes frequently.
 
-### 2. (Optional) Set Up a Virtual Environment
+---
 
-``` bash
-# Create a virtual environment
-python -m venv venv
+Thank you for your understanding and cooperation! 🙏
 
-# Activate the environment
-# On Windows:
-venv\Scripts\activate
-# On macOS/Linux:
-source venv/bin/activate
-```
+---
 
-### 3. Install Dependencies
-
-``` bash
-pip install -r requirements.txt
-```
-
-### 4. Run the application
-
-``` bash
-python app.py
-```
-
-> ℹ️ All required Python packages are listed in `requirements.txt`. Ensure you have Python **3.6+** installed.
-
-## 📝 License
-
-This project is licensed under **MIT license**. See the [LICENSE](LICENSE.txt) file for details.
+*If you have any questions, please contact the maintainers.*
