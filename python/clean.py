@@ -43,7 +43,7 @@ def preprocessing(read_csv):
     cat_cols = df.select_dtypes(include=["object"]).columns.tolist()
     if cat_cols:
         df[cat_cols] = encoder.fit_transform(df[cat_cols])
-        joblib.dump(encoder, "encoder.pkl")  # save encoder for later use
+        joblib.dump(encoder, "data/encoder.pkl")  # save encoder for later use
 
     # Return cleaned DataFrame
     return df
