@@ -1,3 +1,6 @@
 .venv/
 pyrightconfig.json
 
+# exclude the data
+*.csv
+*.pkl
